@@ -102,7 +102,6 @@ body {
 }
 
 .help button {
-   
     width: auto;
     padding: 3%;
     text-align: center;
@@ -147,11 +146,10 @@ body {
 .neptune-table th {
     color: #000000;
     text-align: left;
-    padding: 10px;
+    padding: 12px;
     border-bottom: 1px solid #eee;
     font-weight:600;
     white-space: nowrap;
-
 }
 
 .neptune-table td {
@@ -166,8 +164,9 @@ body {
 .last-column {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 24px;
     padding-left: 20px;
+    padding-right: 20px;
     justify-content: flex-end;
 }
 
@@ -217,6 +216,13 @@ small .count {
     border-radius: 20px;
     width: 80px;
     text-align: center;
+}
+.offwhite{
+    color: #B5BDCD;
+}
+
+.dark-gray{
+    color: #436D7C
 }
 
 .green {
@@ -292,7 +298,6 @@ small .count {
     color: #626D82;
     white-space: nowrap;
     display: block;
-
 }
 
 .sub-heading {
@@ -308,6 +313,7 @@ small .count {
     display: flex;
     gap: 15%;
     padding-right: 4%;
+    padding-left: 3.5px;
 }
 
 .table-wrapper{
