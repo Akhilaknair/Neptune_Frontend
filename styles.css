@@ -267,8 +267,26 @@ small .count {
     padding-right: 10px;
     align-items: center;
     background-color: #ffff;
-    border-radius: 3px;;
+    border-radius: 6px;
     border: 1px solid #e0d9d9;
+}
+
+
+.add-button{
+     width:60px;
+     height:30px;
+     background-color: #ffff;
+    border-radius: 6px;
+    border: 1px solid #e0d9d9;
+    color: #626D82;
+
+}
+
+
+.right-content{
+    display:flex;
+    gap:4px;
+    justify-content: space-between;
 }
 
 .search {
@@ -319,4 +337,87 @@ small .count {
 .table-wrapper{
     border: 2px solid #ebe8e8;
     border-radius: 10px;
+}
+
+/* after adding js func */
+
+.modal-overlay{
+    background-color: rgba(0,0,0,0.5);
+    display: none;
+    height: 100%;
+    width:100%;
+    position: fixed;
+
+}
+
+.modal{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    padding:25px;
+    gap:4px;
+    width:30%;
+    height:auto;
+    border-radius: 20px;
+}
+
+.modal h2{
+    color:rgb(31, 68, 81);
+}
+
+.modal input,
+.modal select{
+     padding:10px 5px;
+     border-radius: 6px;
+     border:1px solid rgb(112, 112, 141);
+     outline: none;
+}
+
+.modal label{
+     padding:8px 0px;
+     color:#344054;
+}
+
+.form-buttons{
+    padding:5px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: end ;
+    gap:10px;
+    padding-top: 15px;
+}
+
+#cancel-btn{
+      padding:15px;
+      border-radius: 10px;
+      text-align: center;
+      background-color: white;
+      border :1px solid rgb(112, 112, 141);
+}
+
+#save-btn{
+    padding:15px;
+    border-radius: 10px;
+    text-align: center;
+    background:rgb(31, 68, 81);
+    color:white;
+    border:1px solid rgb(112, 112, 141);
+}
+
+.waiting-div{
+    padding:20px 0px;
+    display:none;
+}
+
+#doc-status {
+    background-color:#f0e5e5;
+    width:100%;
+    padding:10px;
+    
+}
+
+.show-overlay{
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }

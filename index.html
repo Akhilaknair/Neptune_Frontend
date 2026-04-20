@@ -5,8 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Documents</title>
     <link rel="stylesheet" href="styles.css">
+    
 </head>
 <body>
+    <div class="modal-overlay">
+      <div class="modal">
+        <h2>Add document</h2>
+         <label>Document Name:</label>
+         <input type="text" id="doc-name" placeholder="Enter Document Title" required>
+
+         <label>Status:</label>
+         <select id="doc-status">
+              <option value="Need Signing">Need Signing</option>
+              <option value="Pending" >Pending</option>
+              <option value="Completed">Completed</option>
+         </select>
+
+         <div class="waiting-div">
+          <label>Count of people waiting (in number) :  </label>
+         <input type="number" class="waiting-count">
+         </div>
+
+         <div class="form-buttons">
+           <button id="cancel-btn">Cancel</button>
+           <button id="save-btn">Save</button>
+         </div>
+      </div>
+    </div>
+
   <div class="container">
 
  <!-- sidebar  -->
@@ -75,9 +101,12 @@
 
     <div class="sub-header">
       <h2 class="sub-heading">My Documents</h2>
+      <div class="right-content">
+      <button class="add-button">+ Add</button>
       <div class="search-bar">
          <input type="text" class="search" placeholder="Search documents">
          <img src="Layer_1.svg" alt="search-bar">
+    </div>
     </div>
     </div>
     <!-- table -->
@@ -298,6 +327,7 @@
 
 
 </body>
+<script src="script.js"></script>
 </html>
 
 
